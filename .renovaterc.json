@@ -8,7 +8,9 @@
   },
   "rangeStrategy": "replace",
   "groupName": "all",
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true
+  },
   "minimumReleaseAge": "7 days",
   "prCreation": "not-pending",
   "separateMajorMinor": true,
